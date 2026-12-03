@@ -25,7 +25,7 @@ export default function Home({ guides, videos, reels, questions }) {
   return (
     <Layout
       fullTitle="Dhruva Hospitals Kadapa: 24/7 Mother, Child & IVF Hospital"
-      description="Rated 4.9 on Google. Pregnancy and delivery, Level III NICU, children’s care, gynaecology and IVF at Sandhya Circle, Kadapa. 24/7 emergency: 90368 52311."
+      description="Rated 5.0 on Google. Pregnancy and delivery, Level III NICU, children’s care, gynaecology and IVF at Sandhya Circle, Kadapa. 24/7 emergency: 90368 52311."
       jsonLd={[hospitalSchema(), websiteSchema(), faqSchema(faqs)]}
     >
       <HeroVideo />
