@@ -109,6 +109,7 @@ export default function ServiceArticle({
   return (
     <Layout
       title={service.seoTitle || service.title}
+      fullTitle={service.seoFullTitle}
       description={service.seoDescription || `${service.summary} ${service.title} at Dhruva Hospitals, Kadapa.`}
       image={service.image}
       imageAlt={service.imageAlt}

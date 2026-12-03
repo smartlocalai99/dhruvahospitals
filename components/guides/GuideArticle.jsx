@@ -108,6 +108,7 @@ export default function GuideArticle({ guide, content, lang, otherGuides }) {
   return (
     <Layout
       title={content.seoTitle || content.title}
+      fullTitle={content.fullTitle}
       description={content.description}
       ogLocale={guideLanguages[lang].ogLocale}
       alternates={['en', 'te'].map((code) => ({ hrefLang: guideLanguages[code].hrefLang, path: guidePath(slug, code) }))}

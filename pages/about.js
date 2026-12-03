@@ -61,8 +61,8 @@ const infrastructure = [
 export default function AboutPage() {
   return (
     <Layout
-      fullTitle="About Dhruva Hospitals, Kadapa | Founder & Registration"
-      description="Dhruva Hospitals, Kadapa opened on 1 May 2026: a registered 20-bed hospital for pregnancy, gynaecology, IVF, paediatrics, NICU, surgery, eye and bone care."
+      fullTitle="About Dhruva Hospitals Kadapa: Founder, Doctors & Facilities"
+      description="Opened on 1 May 2026 by paediatrician Dr. Sudarshan Reddy K: a registered 20-bed hospital at Sandhya Circle with a Level III NICU, maternity and IVF care."
       jsonLd={[
         hospitalSchema(),
         breadcrumbSchema([

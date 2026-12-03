@@ -92,6 +92,9 @@ const nextConfig = {
       ...domainRedirects,
       // /index served a second copy of the home page.
       { source: '/index', destination: '/', permanent: true },
+      // Stray characters Google picked up from the site's scripts and reported as 404s.
+      { source: '/\\$', destination: '/', permanent: true },
+      { source: '/&', destination: '/', permanent: true },
       // There is no Telugu home page yet; the Telugu guides are the Telugu entry point.
       { source: '/te', destination: '/te/guides', permanent: false },
       // Google reads route patterns such as /services/[slug] from the site's JavaScript and reports

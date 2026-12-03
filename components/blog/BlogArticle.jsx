@@ -54,6 +54,7 @@ export default function BlogArticle({ post, category, related, service, doctor }
   return (
     <Layout
       title={post.seoTitle || post.title}
+      fullTitle={post.fullTitle}
       description={post.description}
       image={category.image}
       imageAlt={category.imageAlt}

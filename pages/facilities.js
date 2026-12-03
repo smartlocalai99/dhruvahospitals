@@ -10,8 +10,8 @@ import { breadcrumbSchema } from '@/lib/schema';
 export default function FacilitiesPage() {
   return (
     <Layout
-      title="Facilities: NICU, ICU & IVF Lab in Kadapa"
-      description="ICU, Level III NICU, modular operation theatres, IVF lab, diagnostics, pharmacy and 24/7 emergency care at Dhruva Hospitals, Kadapa."
+      fullTitle="Dhruva Hospitals Kadapa Photos & Facilities"
+      description="Photos of Dhruva Hospitals at Sandhya Circle, Kadapa, and its facilities: Level III NICU, ICU, modular operation theatres, IVF lab and 24/7 emergency."
       jsonLd={breadcrumbSchema([
         { name: 'Home', path: '/' },
         { name: 'Facilities', path: '/facilities' },

@@ -12,8 +12,8 @@ import { breadcrumbSchema, videoObjectSchema } from '@/lib/schema';
 export default function DhruvaSpeaksPage({ reels, videos }) {
   return (
     <Layout
-      title="Health Videos & Reels from Our Doctors"
-      description="Instagram reels, YouTube videos and practical health tips from the doctors at Dhruva Hospitals, Kadapa."
+      fullTitle="Dhruva Speaks: Health Videos from Kadapa Doctors"
+      description="Short videos from our gynaecologist, paediatrician and other doctors on pregnancy, newborn care, IVF and child health, from Dhruva Hospitals, Kadapa."
       jsonLd={[
         breadcrumbSchema([
           { name: 'Home', path: '/' },

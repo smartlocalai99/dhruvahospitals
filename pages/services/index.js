@@ -9,8 +9,8 @@ import { breadcrumbSchema } from '@/lib/schema';
 export default function ServicesPage() {
   return (
     <Layout
-      title="Medical Services in Kadapa"
-      description="Pregnancy & delivery, gynaecology, IVF, paediatrics & NICU, general medicine, surgery, eye care, orthopaedics and diagnostics at Dhruva Hospitals, Kadapa."
+      fullTitle="Hospital Services in Kadapa: Maternity, NICU, IVF & More"
+      description="11 services under one roof in Kadapa: pregnancy and delivery, Level III NICU, paediatrics, gynaecology, IVF, surgery, eye and bone care, 24/7 emergency."
       jsonLd={breadcrumbSchema([
         { name: 'Home', path: '/' },
         { name: 'Services', path: '/services' },

@@ -24,8 +24,8 @@ const standards = [
 export default function DoctorsPage() {
   return (
     <Layout
-      title="Kadapa Doctors: Gynaecologist, Paediatrician"
-      description="Meet the specialists at Dhruva Hospitals, Kadapa: IVF and gynaecology, neonatology and paediatrics, general medicine, surgery and more."
+      fullTitle="Dhruva Hospitals Kadapa Doctors List and Specialists"
+      description="Dr. S Mounika Reddy (gynaecology, IVF), Dr. Sudarshan Reddy K (paediatrics, NICU), Dr. B Surya (medicine), Dr. M Vinay Kumar (surgery) and more in Kadapa."
       jsonLd={breadcrumbSchema([
         { name: 'Home', path: '/' },
         { name: 'Doctors', path: '/doctors' },

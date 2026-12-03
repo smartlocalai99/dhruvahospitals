@@ -42,8 +42,8 @@ const infoCards = [
 export default function ContactPage() {
   return (
     <Layout
-      title="Contact & Directions in Kadapa"
-      description="Address, map, phone and WhatsApp for Dhruva Hospitals at Sandhya Circle, Dwaraka Nagar, Kadapa, beside Raithu Bazar. OPD 9 AM – 8 PM; 24/7 emergency +91 90368 52311."
+      fullTitle="Dhruva Hospitals Kadapa: Address, Phone Number & Directions"
+      description="At Sandhya Circle, Dwaraka Nagar, beside Raithu Bazar, Kadapa. Book on 99599 59694 or WhatsApp. 24/7 emergency: 90368 52311. OPD 9 AM to 8 PM."
       jsonLd={[
         hospitalSchema(),
         breadcrumbSchema([

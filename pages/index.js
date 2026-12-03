@@ -24,8 +24,8 @@ import { faqSchema, hospitalSchema, websiteSchema } from '@/lib/schema';
 export default function Home({ guides, videos, reels, questions }) {
   return (
     <Layout
-      fullTitle="Dhruva Hospitals, Kadapa – Maternity, Children’s & IVF Hospital"
-      description="Hospital in Kadapa for pregnancy and delivery, children and newborns with a Level III NICU, gynaecology and IVF, plus 24/7 emergency care. Call +91 99599 59694."
+      fullTitle="Dhruva Hospitals Kadapa: 24/7 Mother, Child & IVF Hospital"
+      description="Rated 4.9 on Google. Pregnancy and delivery, Level III NICU, children’s care, gynaecology and IVF at Sandhya Circle, Kadapa. 24/7 emergency: 90368 52311."
       jsonLd={[hospitalSchema(), websiteSchema(), faqSchema(faqs)]}
     >
       <HeroVideo />
