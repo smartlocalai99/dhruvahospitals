@@ -9,7 +9,6 @@ import { site } from '@/lib/site';
 // Phones in portrait get a 720×1280 crop; everything else gets 1920×1080.
 // Each comes as AV1 (about 40% smaller) and H.264 (plays everywhere, hardware-decoded).
 const MOBILE_QUERY = '(max-width: 767px) and (orientation: portrait)';
-const VIDEO_START_DELAY_MS = 2000;
 const AV1_TYPE = 'video/mp4; codecs="av01.0.08M.08"';
 
 const SOURCES = {
@@ -77,15 +76,6 @@ const glassCard =
 // Events that count as a user gesture for media playback.
 const GESTURE_EVENTS = ['touchend', 'click', 'keydown'];
 
-function whenIdle(callback) {
-  if ('requestIdleCallback' in window) {
-    const id = window.requestIdleCallback(callback, { timeout: 2000 });
-    return () => window.cancelIdleCallback(id);
-  }
-  const id = window.setTimeout(callback, 1000);
-  return () => window.clearTimeout(id);
-}
-
 // Phones on mobile data keep the poster: the video is several megabytes. Wi-Fi visitors still get it.
 function prefersStill() {
   const connection = navigator.connection;
@@ -104,8 +94,9 @@ export default function HeroVideo() {
   const [playing, setPlaying] = useState(false);
   const [paused, setPaused] = useState(false);
 
-  // Start the video a moment after the page has loaded, once the browser is idle, so the
-  // multi-megabyte file never competes with the poster (the largest paint), fonts and scripts.
+  // Start the video as soon as the page is interactive. The poster (the largest paint) is
+  // requested from the HTML with high priority before this runs, and the files are encoded
+  // with the index first, so playback begins after the first second or so has downloaded.
   // The poster is the video's first frame, so the switch is seamless. Reduced-motion,
   // data-saver and 2G visitors keep the poster (they can still press play).
   useEffect(() => {
@@ -114,24 +105,12 @@ export default function HeroVideo() {
       setPaused(true);
       return undefined;
     }
-    let cancelIdle = () => {};
-    let timer = 0;
     let cancelled = false;
-    const start = () => {
-      timer = window.setTimeout(() => {
-        cancelIdle = whenIdle(async () => {
-          const src = await chooseSource();
-          if (!cancelled) setSource(src);
-        });
-      }, VIDEO_START_DELAY_MS);
-    };
-    if (document.readyState === 'complete') start();
-    else window.addEventListener('load', start, { once: true });
+    chooseSource().then((src) => {
+      if (!cancelled) setSource(src);
+    });
     return () => {
       cancelled = true;
-      window.clearTimeout(timer);
-      cancelIdle();
-      window.removeEventListener('load', start);
     };
   }, []);
 
@@ -230,13 +209,13 @@ export default function HeroVideo() {
 
       <video
         ref={videoRef}
-        className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ${
+        className={`absolute inset-0 h-full w-full object-cover transition-opacity duration-300 ${
           playing ? 'opacity-100' : 'opacity-0'
         }`}
         muted
         loop
         playsInline
-        preload="none"
+        preload="auto"
         disablePictureInPicture
         disableRemotePlayback
         aria-hidden="true"
