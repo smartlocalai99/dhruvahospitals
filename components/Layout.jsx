@@ -23,6 +23,7 @@ export default function Layout({
   imageAlt = 'Doctors at Dhruva Hospitals, Kadapa',
   imageWidth, // og:image size in pixels; known for the default image, optional elsewhere
   imageHeight,
+  article, // { publishedTime, modifiedTime } marks the page as an article (Pinterest Rich Pins, Facebook)
   jsonLd,
   noindex = false,
   ogLocale = 'en_IN',
@@ -48,7 +49,9 @@ export default function Layout({
         {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={pageUrl} />}
         {/* Lets Google show large photo previews (Discover, image results) instead of thumbnails. */}
         {!noindex && <meta name="robots" content="max-image-preview:large" />}
-        <meta property="og:type" content="website" />
+        <meta property="og:type" content={article ? 'article' : 'website'} />
+        {article?.publishedTime && <meta property="article:published_time" content={article.publishedTime} />}
+        {article?.modifiedTime && <meta property="article:modified_time" content={article.modifiedTime} />}
         <meta property="og:locale" content={ogLocale} />
         {alternates.map((alternate) => (
           <link key={alternate.hrefLang} rel="alternate" hrefLang={alternate.hrefLang} href={absoluteUrl(alternate.path)} />

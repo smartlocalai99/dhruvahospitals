@@ -1,0 +1,917 @@
+[
+ {
+  "url": "https://www.dhruvahospitals.com/services/pregnancy",
+  "kind": "service",
+  "h1": "Pregnancy Care & Delivery in Kadapa",
+  "title": "Maternity Hospital in Kadapa: Pregnancy Care",
+  "description": "Antenatal check-ups, pregnancy scans, normal and caesarean delivery and high-risk pregnancy care in Kadapa, with a Level III NICU in the same building.",
+  "image": "https://www.dhruvahospitals.com/images/pregnancy-consultation.jpg",
+  "imageAlt": "Obstetrician talking with a pregnant woman during an antenatal check-up",
+  "section": "Services",
+  "crumbs": [
+   "Home",
+   "Services",
+   "Pregnancy Care"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/services/gynaecology",
+  "kind": "service",
+  "h1": "Gynaecology Care in Kadapa",
+  "title": "Gynecologist in Kadapa: Dr. S Mounika Reddy, MS (OBG)",
+  "description": "Periods, PCOD, fibroids, cysts, pregnancy and laparoscopic surgery with Dr. S Mounika Reddy, MS OBG, FMAS, at Sandhya Circle, Kadapa. Call 99599 59694.",
+  "image": "https://www.dhruvahospitals.com/images/gynaecologist-consultation-desk.jpg",
+  "imageAlt": "Gynaecologist Dr. S Mounika Reddy at the consultation desk",
+  "section": "Services",
+  "crumbs": [
+   "Home",
+   "Services",
+   "Gynaecology"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/services/paediatrics",
+  "kind": "service",
+  "h1": "Paediatrician & Children’s Hospital Care in Kadapa",
+  "title": "Pediatrician in Kadapa: Dr. Sudarshan Reddy K, 24/7 Care",
+  "description": "Child specialist Dr. Sudarshan Reddy K, DNB Paediatrics with an IAP neonatology fellowship: check-ups, vaccines, children’s ward and 24/7 emergency.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-examining-baby.jpg",
+  "imageAlt": "Paediatrician examining a baby on a parent’s lap",
+  "section": "Services",
+  "crumbs": [
+   "Home",
+   "Services",
+   "Paediatrics & Child Care"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/services/neonatal",
+  "kind": "service",
+  "h1": "Newborn Care & Level III NICU in Kadapa",
+  "title": "Level III NICU in Kadapa | Newborn Care",
+  "description": "Level III NICU in Kadapa, open 24/7 and led by neonatologist Dr. Sudarshan Reddy K: preterm baby care, HFNC and CPAP, ventilator support and jaundice treatment.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-checking-baby.jpg",
+  "imageAlt": "Paediatrician listening to a baby’s heartbeat with a stethoscope",
+  "section": "Services",
+  "crumbs": [
+   "Home",
+   "Services",
+   "Newborn Care & NICU"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/services/fertility",
+  "kind": "service",
+  "h1": "Fertility & IVF Treatment in Kadapa",
+  "title": "IVF & Test Tube Baby Centre in Kadapa",
+  "description": "IVF (test tube baby), IUI and ICSI in Kadapa with fertility specialist Dr. S Mounika Reddy, plus male infertility care and semen analysis in our own embryology lab.",
+  "image": "https://www.dhruvahospitals.com/images/dr-mounika-reddy-holding-baby.jpg",
+  "imageAlt": "Fertility specialist Dr. S Mounika Reddy holding a smiling baby",
+  "section": "Services",
+  "crumbs": [
+   "Home",
+   "Services",
+   "Fertility & IVF"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/services/cancer",
+  "kind": "service",
+  "h1": "Women's Cancer Screening in Kadapa",
+  "title": "Women's Cancer Screening in Kadapa",
+  "description": "Screening for cervical (Pap smear), breast, ovarian and uterine cancers in Kadapa, with guidance on the right tests for your age and risk factors.",
+  "image": "https://www.dhruvahospitals.com/images/doctors-in-consultation-room.jpg",
+  "imageAlt": "Dr. S Mounika Reddy and Dr. Sudarshan Reddy K in a consultation room",
+  "section": "Services",
+  "crumbs": [
+   "Home",
+   "Services",
+   "Cancer Screening"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/services/diagnostics",
+  "kind": "service",
+  "h1": "Diagnostics & Lab in Kadapa",
+  "title": "Diagnostic Centre in Kadapa: Lab, Ultrasound, X-Ray & ECG",
+  "description": "Blood and hormone tests, semen analysis, digital X-ray, ECG, ultrasound and Doppler under one roof at Sandhya Circle, Kadapa. Call 99599 59694.",
+  "image": "https://www.dhruvahospitals.com/images/chest-x-ray-diagnostics.jpg",
+  "imageAlt": "Chest X-ray on a monitor in the diagnostic centre",
+  "section": "Services",
+  "crumbs": [
+   "Home",
+   "Services",
+   "Diagnostics & Lab"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/services/surgery",
+  "kind": "service",
+  "h1": "Laparoscopic & General Surgery in Kadapa",
+  "title": "Laparoscopic Surgeon in Kadapa: Dr. M Vinay Kumar",
+  "description": "Keyhole surgery for gallbladder stones and other conditions with Dr. M Vinay Kumar, MS, FMAS. Modular theatres, ICU support and 24/7 emergency in Kadapa.",
+  "image": "https://www.dhruvahospitals.com/images/modular-operation-theatre.jpg",
+  "imageAlt": "Modular operation theatre at Dhruva Hospitals, Kadapa",
+  "section": "Services",
+  "crumbs": [
+   "Home",
+   "Services",
+   "General & Laparoscopic Surgery"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/services/general-medicine",
+  "kind": "service",
+  "h1": "General Medicine & Critical Care in Kadapa",
+  "title": "General Physician & ICU Care in Kadapa",
+  "description": "General physician consultations, diabetes care, a 24/7 emergency team and ICU with ventilator support in Kadapa, led by JIPMER-trained physician Dr. B Surya.",
+  "image": "https://www.dhruvahospitals.com/images/doctor-explaining-x-ray.jpg",
+  "imageAlt": "Doctor explaining a chest X-ray to a patient",
+  "section": "Services",
+  "crumbs": [
+   "Home",
+   "Services",
+   "General Medicine & Critical Care"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/services/ophthalmology",
+  "kind": "service",
+  "h1": "Eye Care & Ophthalmologist in Kadapa",
+  "title": "Eye Specialist in Kadapa: Dr. Vasanta Kumari, Eye Doctor",
+  "description": "Eye check-ups, red or watery eyes and diabetic eye checks with ophthalmologist Dr. Vasanta Kumari, MBBS, MS, at Sandhya Circle, Kadapa. Call 99599 59694.",
+  "image": "https://www.dhruvahospitals.com/images/gallery/dhruva-hospitals-reception.jpg",
+  "imageAlt": "Reception desk at Dhruva Hospitals, Kadapa",
+  "section": "Services",
+  "crumbs": [
+   "Home",
+   "Services",
+   "Eye Care (Ophthalmology)"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/services/orthopaedics",
+  "kind": "service",
+  "h1": "Orthopaedic Care in Kadapa",
+  "title": "Orthopaedic Doctor in Kadapa | Bone & Joint",
+  "description": "Bone, joint and injury care in Kadapa with senior orthopaedic surgeon Dr. B Someshwar Reddy (MBBS, MS Ortho) at Dhruva Hospitals. Call +91 99599 59694.",
+  "image": "https://www.dhruvahospitals.com/images/doctor-explaining-x-ray.jpg",
+  "imageAlt": "Doctor explaining an X-ray to a patient",
+  "section": "Services",
+  "crumbs": [
+   "Home",
+   "Services",
+   "Orthopaedics"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/early-signs-of-pregnancy",
+  "kind": "blog",
+  "h1": "Early signs of pregnancy and when to take a pregnancy test",
+  "title": "Early Signs of Pregnancy and When to Test",
+  "description": "The first signs of pregnancy, when a home urine test is most reliable, what a negative result means, and when to book your first check-up in Kadapa.",
+  "image": "https://www.dhruvahospitals.com/images/pregnancy-consultation.jpg",
+  "imageAlt": "Obstetrician talking with a pregnant woman during an antenatal check-up",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Early signs of pregnancy and when to take a pregnancy test"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/antenatal-check-up-schedule",
+  "kind": "blog",
+  "h1": "Pregnancy check-ups: how often and what happens at each visit",
+  "title": "Pregnancy Check-up Schedule, Visit by Visit",
+  "description": "How often you need antenatal check-ups, what is checked at each visit, which scans and blood tests to expect, and what to bring to your appointments.",
+  "image": "https://www.dhruvahospitals.com/images/pregnancy-consultation.jpg",
+  "imageAlt": "Obstetrician talking with a pregnant woman during an antenatal check-up",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Pregnancy check-ups: how often and what happens at each visit"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/pregnancy-scans-guide",
+  "kind": "blog",
+  "h1": "Pregnancy scans: which ultrasound scans you need and when",
+  "title": "Pregnancy Scans by Month: Names, Weeks and Purpose",
+  "description": "The dating (NT) scan, the anomaly (TIFFA) scan and growth scans explained: when each is done, what it checks and how to prepare. Pregnancy ultrasound in Kadapa.",
+  "image": "https://www.dhruvahospitals.com/images/pregnancy-consultation.jpg",
+  "imageAlt": "Obstetrician talking with a pregnant woman during an antenatal check-up",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Pregnancy scans: which ultrasound scans you need and when"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/pregnancy-diet-indian-foods",
+  "kind": "blog",
+  "h1": "What to eat in pregnancy: a simple Indian diet guide",
+  "title": "Pregnancy Diet: What to Eat and Avoid",
+  "description": "Which Indian foods to eat in pregnancy, which to avoid, how much tea and coffee is safe, and why folic acid and iron matter. Practical, simple advice.",
+  "image": "https://www.dhruvahospitals.com/images/pregnancy-consultation.jpg",
+  "imageAlt": "Obstetrician talking with a pregnant woman during an antenatal check-up",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "What to eat in pregnancy: a simple Indian diet guide"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/gestational-diabetes-test-pregnancy",
+  "kind": "blog",
+  "h1": "Sugar test in pregnancy (GDM test): when it is done and what the result means",
+  "title": "GDM Sugar Test in Pregnancy Explained",
+  "description": "How the 75 g glucose test for gestational diabetes is done in India, when to take it, what a 2-hour value of 140 mg/dL or more means, and how GDM is managed.",
+  "image": "https://www.dhruvahospitals.com/images/pregnancy-consultation.jpg",
+  "imageAlt": "Obstetrician talking with a pregnant woman during an antenatal check-up",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Sugar test in pregnancy (GDM test): when it is done and what the result means"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/high-bp-in-pregnancy-pre-eclampsia",
+  "kind": "blog",
+  "h1": "High BP in pregnancy and pre-eclampsia: warning signs to know",
+  "title": "High BP in Pregnancy: Pre-eclampsia Signs",
+  "description": "Pre-eclampsia symptoms such as severe headache, blurred vision and sudden swelling, who is at higher risk, and why every check-up measures your BP.",
+  "image": "https://www.dhruvahospitals.com/images/pregnancy-consultation.jpg",
+  "imageAlt": "Obstetrician talking with a pregnant woman during an antenatal check-up",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "High BP in pregnancy and pre-eclampsia: warning signs to know"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/anaemia-in-pregnancy",
+  "kind": "blog",
+  "h1": "Anaemia in pregnancy: low haemoglobin, symptoms and treatment",
+  "title": "Anaemia in Pregnancy: Low Hb Explained",
+  "description": "Why haemoglobin falls in pregnancy, the symptoms of anaemia, iron-rich Indian foods, how to take iron tablets properly, and when low Hb needs more treatment.",
+  "image": "https://www.dhruvahospitals.com/images/pregnancy-consultation.jpg",
+  "imageAlt": "Obstetrician talking with a pregnant woman during an antenatal check-up",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Anaemia in pregnancy: low haemoglobin, symptoms and treatment"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/normal-delivery-vs-c-section",
+  "kind": "blog",
+  "h1": "Normal delivery or C-section: which is better?",
+  "title": "Normal Delivery or C-Section: Which Is Better?",
+  "description": "Normal delivery or C-section, which is better? Compare recovery, risks and future pregnancies, when a caesarean is needed, and what a scissor delivery is.",
+  "image": "https://www.dhruvahospitals.com/images/pregnancy-consultation.jpg",
+  "imageAlt": "Obstetrician talking with a pregnant woman during an antenatal check-up",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Normal delivery or C-section: which is better?"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/painless-delivery-epidural",
+  "kind": "blog",
+  "h1": "What is painless normal delivery? How an epidural works",
+  "title": "What Is Painless Normal Delivery?",
+  "description": "Painless normal delivery means a vaginal birth with an epidural. How it works, how soon it takes effect, side effects, the back pain myth and other pain relief.",
+  "image": "https://www.dhruvahospitals.com/images/pregnancy-consultation.jpg",
+  "imageAlt": "Obstetrician talking with a pregnant woman during an antenatal check-up",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "What is painless normal delivery? How an epidural works"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/signs-of-labour-hospital-bag",
+  "kind": "blog",
+  "h1": "Signs of labour, when to come to hospital, and what to pack",
+  "title": "Signs of Labour and Hospital Bag Checklist",
+  "description": "How to tell real labour pains from practice contractions, when to come to hospital, warning signs that cannot wait, and a hospital bag checklist.",
+  "image": "https://www.dhruvahospitals.com/images/pregnancy-consultation.jpg",
+  "imageAlt": "Obstetrician talking with a pregnant woman during an antenatal check-up",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Signs of labour, when to come to hospital, and what to pack"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/bleeding-in-early-pregnancy",
+  "kind": "blog",
+  "h1": "Bleeding or pain in early pregnancy: miscarriage and ectopic pregnancy signs",
+  "title": "Bleeding in Early Pregnancy: When to Worry",
+  "description": "Spotting or bleeding in early pregnancy can be harmless or a sign of miscarriage or ectopic pregnancy. The emergency signs, tests and treatment.",
+  "image": "https://www.dhruvahospitals.com/images/pregnancy-consultation.jpg",
+  "imageAlt": "Obstetrician talking with a pregnant woman during an antenatal check-up",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Bleeding or pain in early pregnancy: miscarriage and ectopic pregnancy signs"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/recovery-after-delivery-postnatal-care",
+  "kind": "blog",
+  "h1": "Recovery after delivery: bleeding, stitches, mood and the 6-week check",
+  "title": "Recovery After Delivery: What Is Normal",
+  "description": "What is normal after a normal delivery or C-section, warning signs that need a doctor, baby blues versus postnatal depression, and the 6-week check-up.",
+  "image": "https://www.dhruvahospitals.com/images/pregnancy-consultation.jpg",
+  "imageAlt": "Obstetrician talking with a pregnant woman during an antenatal check-up",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Recovery after delivery: bleeding, stitches, mood and the 6-week check"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/newborn-jaundice",
+  "kind": "blog",
+  "h1": "Jaundice in newborn babies: when it is normal and when to worry",
+  "title": "Newborn Jaundice: When to Worry",
+  "description": "Why newborns turn yellow, how to check for jaundice at home, the warning signs that need hospital care straight away, and how phototherapy works.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-checking-baby.jpg",
+  "imageAlt": "Paediatrician listening to a baby’s heartbeat with a stethoscope",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Jaundice in newborn babies: when it is normal and when to worry"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/breastfeeding-first-days",
+  "kind": "blog",
+  "h1": "Breastfeeding in the first few days: colostrum, how often to feed and getting help",
+  "title": "Breastfeeding in the First Few Days",
+  "description": "Starting breastfeeding in the first hour, why colostrum matters, how often a newborn should feed, when your milk comes in, and when to ask for help.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-checking-baby.jpg",
+  "imageAlt": "Paediatrician listening to a baby’s heartbeat with a stethoscope",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Breastfeeding in the first few days: colostrum, how often to feed and getting help"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/baby-vaccination-schedule-india",
+  "kind": "blog",
+  "h1": "Baby vaccination schedule in India: the national immunisation chart",
+  "title": "Baby Vaccination Chart India: Govt Schedule From Birth",
+  "description": "India’s National Immunization Schedule from birth to 16 years in one table: BCG, polio, pentavalent, rotavirus, PCV, MR, DPT boosters and Td.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-checking-baby.jpg",
+  "imageAlt": "Paediatrician listening to a baby’s heartbeat with a stethoscope",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Baby vaccination schedule in India: the national immunisation chart"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/premature-baby-nicu-care",
+  "kind": "blog",
+  "h1": "Premature babies and NICU care: what parents should know",
+  "title": "Premature Baby and NICU Care Explained",
+  "description": "What counts as a premature birth, why babies are born early, what happens in a NICU, kangaroo mother care, and caring for a preterm baby after going home.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-checking-baby.jpg",
+  "imageAlt": "Paediatrician listening to a baby’s heartbeat with a stethoscope",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Premature babies and NICU care: what parents should know"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/newborn-danger-signs",
+  "kind": "blog",
+  "h1": "Danger signs in a newborn baby: when to go to hospital straight away",
+  "title": "7 Danger Signs in a Newborn Baby: When to Go to Hospital",
+  "description": "WHO’s 7 newborn danger signs: not feeding well, fits, fast breathing, chest indrawing, fever, low temperature, moving only when touched. When to rush in.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-checking-baby.jpg",
+  "imageAlt": "Paediatrician listening to a baby’s heartbeat with a stethoscope",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Danger signs in a newborn baby: when to go to hospital straight away"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/newborn-care-at-home",
+  "kind": "blog",
+  "h1": "Caring for your newborn at home: bathing, cord care, sleep and warmth",
+  "title": "Newborn Baby and Mother Care at Home: First Weeks Guide",
+  "description": "Practical newborn care for the first weeks at home: warmth, umbilical cord care, safe bathing, safe sleep, vaccines and the signs that need a doctor.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-checking-baby.jpg",
+  "imageAlt": "Paediatrician listening to a baby’s heartbeat with a stethoscope",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Caring for your newborn at home: bathing, cord care, sleep and warmth"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/fever-in-children",
+  "kind": "blog",
+  "h1": "Fever in children: home care and when to see a doctor",
+  "title": "Fever in Children: When to See a Doctor",
+  "description": "How to take your child’s temperature, safe home care for fever, medicines to avoid (especially in dengue season), and the warning signs that need urgent care.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-examining-baby.jpg",
+  "imageAlt": "Paediatrician examining a baby on a parent’s lap",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Fever in children: home care and when to see a doctor"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/febrile-seizures-fits-with-fever",
+  "kind": "blog",
+  "h1": "Fits with fever (febrile seizures) in children: what to do",
+  "title": "Febrile Seizures (Fits With Fever) in Kids",
+  "description": "What a febrile seizure looks like, what to do during the fit, when to call for emergency help, the tests done in hospital, and whether it means epilepsy.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-examining-baby.jpg",
+  "imageAlt": "Paediatrician examining a baby on a parent’s lap",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Fits with fever (febrile seizures) in children: what to do"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/diarrhoea-vomiting-children-ors",
+  "kind": "blog",
+  "h1": "Loose motions and vomiting in children: ORS, zinc and danger signs",
+  "title": "Loose Motions in Children: ORS, Zinc and When to Worry",
+  "description": "Give ORS in small sips after every loose stool, keep breastfeeding and give zinc for 10 to 14 days. The signs of dehydration that need a doctor today.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-examining-baby.jpg",
+  "imageAlt": "Paediatrician examining a baby on a parent’s lap",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Loose motions and vomiting in children: ORS, zinc and danger signs"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/pneumonia-in-children-fast-breathing",
+  "kind": "blog",
+  "h1": "Cough with fast breathing: signs of pneumonia in children",
+  "title": "Is Your Child Breathing Too Fast? Pneumonia Signs by Age",
+  "description": "Count breaths for one minute. WHO calls it fast at 60+ under 2 months, 50+ at 2 to 12 months and 40+ at 1 to 5 years. Signs that need hospital care.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-examining-baby.jpg",
+  "imageAlt": "Paediatrician examining a baby on a parent’s lap",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Cough with fast breathing: signs of pneumonia in children"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/child-development-milestones",
+  "kind": "blog",
+  "h1": "Child development milestones and when to get a developmental assessment",
+  "title": "Child Development Milestones and Assessment",
+  "description": "When babies usually sit, crawl, stand and walk (WHO age windows), how speech develops, and the signs that need a developmental assessment in Kadapa.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-examining-baby.jpg",
+  "imageAlt": "Paediatrician examining a baby on a parent’s lap",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Child development milestones and when to get a developmental assessment"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/when-to-take-child-to-hospital",
+  "kind": "blog",
+  "h1": "When to take your baby or child to hospital: emergency signs",
+  "title": "Baby or Toddler Unwell? 12 Signs to Go to Hospital Now",
+  "description": "Fast or noisy breathing, fits, blue lips, a rash that doesn’t fade, no urine for 12 hours: when to take your child to hospital, and what to bring.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-examining-baby.jpg",
+  "imageAlt": "Paediatrician examining a baby on a parent’s lap",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "When to take your baby or child to hospital: emergency signs"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/choosing-a-paediatrician-kadapa",
+  "kind": "blog",
+  "h1": "Choosing a paediatrician in Kadapa: what parents should check",
+  "title": "Choosing a Paediatrician in Kadapa",
+  "description": "What to look for in a child specialist in Kadapa: qualifications, newborn and emergency cover, vaccination records, and questions to ask at the first visit.",
+  "image": "https://www.dhruvahospitals.com/images/paediatrician-examining-baby.jpg",
+  "imageAlt": "Paediatrician examining a baby on a parent’s lap",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Choosing a paediatrician in Kadapa: what parents should check"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/pcod-pcos-symptoms-treatment",
+  "kind": "blog",
+  "h1": "What is PCOD? PCOD and PCOS symptoms, tests and treatment",
+  "title": "What Is PCOD? PCOD and PCOS Symptoms",
+  "description": "What PCOD (PCOS) is, the common symptoms such as irregular periods, acne and weight gain, PCOD vs PCOS, how it is diagnosed, and the treatment options.",
+  "image": "https://www.dhruvahospitals.com/images/gynaecologist-consultation-desk.jpg",
+  "imageAlt": "Gynaecologist Dr. S Mounika Reddy at the consultation desk",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "What is PCOD? PCOD and PCOS symptoms, tests and treatment"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/irregular-periods-causes",
+  "kind": "blog",
+  "h1": "Irregular periods: common causes and when to see a gynaecologist",
+  "title": "Irregular Periods: Causes and When to Worry",
+  "description": "What counts as an irregular period, common causes such as stress, weight change, PCOS and thyroid problems, and when to see a gynaecologist.",
+  "image": "https://www.dhruvahospitals.com/images/gynaecologist-consultation-desk.jpg",
+  "imageAlt": "Gynaecologist Dr. S Mounika Reddy at the consultation desk",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Irregular periods: common causes and when to see a gynaecologist"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/heavy-periods-causes-treatment",
+  "kind": "blog",
+  "h1": "Heavy periods: causes, tests and treatment options",
+  "title": "Heavy Periods: Causes and Treatment",
+  "description": "How to tell if your periods are too heavy, common causes such as fibroids and PCOS, the tests a gynaecologist may do, and treatments from tablets to surgery.",
+  "image": "https://www.dhruvahospitals.com/images/gynaecologist-consultation-desk.jpg",
+  "imageAlt": "Gynaecologist Dr. S Mounika Reddy at the consultation desk",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Heavy periods: causes, tests and treatment options"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/white-discharge-vaginal-discharge",
+  "kind": "blog",
+  "h1": "White discharge in females: what it is, causes and when to worry",
+  "title": "What Is White Discharge? Causes in Females",
+  "description": "What white discharge is, the normal reasons it increases, the changes that can mean an infection, when to see a gynaecologist, and gentle hygiene tips.",
+  "image": "https://www.dhruvahospitals.com/images/gynaecologist-consultation-desk.jpg",
+  "imageAlt": "Gynaecologist Dr. S Mounika Reddy at the consultation desk",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "White discharge in females: what it is, causes and when to worry"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/fibroids-uterus-symptoms-treatment",
+  "kind": "blog",
+  "h1": "Fibroids in the uterus: symptoms and treatment options",
+  "title": "Uterine Fibroids: Symptoms and Treatment",
+  "description": "What uterine fibroids are, symptoms such as heavy periods and pressure, how they are found on ultrasound, and treatment from medicines to surgery.",
+  "image": "https://www.dhruvahospitals.com/images/gynaecologist-consultation-desk.jpg",
+  "imageAlt": "Gynaecologist Dr. S Mounika Reddy at the consultation desk",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Fibroids in the uterus: symptoms and treatment options"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/ovarian-cyst-symptoms-treatment",
+  "kind": "blog",
+  "h1": "Ovarian cysts: symptoms, scans and when surgery is needed",
+  "title": "Ovarian Cyst: Symptoms and When to Operate",
+  "description": "Most ovarian cysts are harmless and go away on their own. The symptoms, warning signs of a twisted or burst cyst, follow-up scans and when surgery is advised.",
+  "image": "https://www.dhruvahospitals.com/images/gynaecologist-consultation-desk.jpg",
+  "imageAlt": "Gynaecologist Dr. S Mounika Reddy at the consultation desk",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Ovarian cysts: symptoms, scans and when surgery is needed"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/hysterectomy-recovery-laparoscopic",
+  "kind": "blog",
+  "h1": "Hysterectomy (removal of the uterus): reasons, laparoscopic surgery and recovery",
+  "title": "Hysterectomy: Reasons and Recovery Time",
+  "description": "Why a hysterectomy may be advised, open versus laparoscopic surgery, the hospital stay, recovery time, warning signs after surgery, and returning to work.",
+  "image": "https://www.dhruvahospitals.com/images/gynaecologist-consultation-desk.jpg",
+  "imageAlt": "Gynaecologist Dr. S Mounika Reddy at the consultation desk",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Hysterectomy (removal of the uterus): reasons, laparoscopic surgery and recovery"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/menopause-symptoms-bleeding-after-menopause",
+  "kind": "blog",
+  "h1": "Menopause: symptoms, treatment and why bleeding after menopause needs a check",
+  "title": "Menopause Symptoms and Bleeding After",
+  "description": "Menopause symptoms such as hot flushes, poor sleep and mood changes, treatment options, bone and heart health, and why bleeding after menopause needs a check.",
+  "image": "https://www.dhruvahospitals.com/images/gynaecologist-consultation-desk.jpg",
+  "imageAlt": "Gynaecologist Dr. S Mounika Reddy at the consultation desk",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Menopause: symptoms, treatment and why bleeding after menopause needs a check"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/pap-smear-cervical-cancer-screening",
+  "kind": "blog",
+  "h1": "Pap smear and cervical cancer screening: who needs it and how often",
+  "title": "Pap Smear Test: Who Needs It and When",
+  "description": "Why cervical cancer screening matters, WHO advice on starting at 30, what happens during a Pap smear, symptoms not to ignore, and HPV vaccination.",
+  "image": "https://www.dhruvahospitals.com/images/gynaecologist-consultation-desk.jpg",
+  "imageAlt": "Gynaecologist Dr. S Mounika Reddy at the consultation desk",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Pap smear and cervical cancer screening: who needs it and how often"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/contraception-options-family-planning",
+  "kind": "blog",
+  "h1": "Family planning: contraception options after marriage and after delivery",
+  "title": "Contraception Options and Family Planning",
+  "description": "Compare contraception options: Copper-T, pills, injections, condoms and sterilisation, plus emergency contraception and starting after delivery.",
+  "image": "https://www.dhruvahospitals.com/images/gynaecologist-consultation-desk.jpg",
+  "imageAlt": "Gynaecologist Dr. S Mounika Reddy at the consultation desk",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Family planning: contraception options after marriage and after delivery"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/choosing-a-gynaecologist-kadapa",
+  "kind": "blog",
+  "h1": "Choosing a gynaecologist in Kadapa: what to look for",
+  "title": "Choosing a Gynaecologist in Kadapa",
+  "description": "What to check when choosing a gynaecologist in Kadapa: qualifications, delivery and emergency cover, NICU access, scans and lab, and questions to ask.",
+  "image": "https://www.dhruvahospitals.com/images/gynaecologist-consultation-desk.jpg",
+  "imageAlt": "Gynaecologist Dr. S Mounika Reddy at the consultation desk",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Choosing a gynaecologist in Kadapa: what to look for"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/test-tube-baby-ivf-kadapa",
+  "kind": "blog",
+  "h1": "Test tube baby (IVF) in Kadapa: how it works, step by step",
+  "title": "Test Tube Baby (IVF) in Kadapa: The Steps",
+  "description": "What a test tube baby (IVF) is, who needs it, each step from injections to embryo transfer, what affects success, and IVF at Dhruva Hospitals, Kadapa.",
+  "image": "https://www.dhruvahospitals.com/images/dr-mounika-reddy-holding-baby.jpg",
+  "imageAlt": "Fertility specialist Dr. S Mounika Reddy holding a smiling baby",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Test tube baby (IVF) in Kadapa: how it works, step by step"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/when-to-see-fertility-specialist",
+  "kind": "blog",
+  "h1": "When to see a fertility doctor: trying for a baby without success",
+  "title": "When to See a Fertility Doctor",
+  "description": "When to see a fertility doctor: after a year of trying, or sooner if you are 36 or older or have irregular periods, plus the first tests for both partners.",
+  "image": "https://www.dhruvahospitals.com/images/dr-mounika-reddy-holding-baby.jpg",
+  "imageAlt": "Fertility specialist Dr. S Mounika Reddy holding a smiling baby",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "When to see a fertility doctor: trying for a baby without success"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/semen-analysis-test",
+  "kind": "blog",
+  "h1": "How is semen analysis done? Preparation, the test and your report",
+  "title": "Semen Analysis (HSA) Test: Procedure, Normal Values & Report",
+  "description": "How the semen analysis (HSA) test is done, how to prepare, the WHO normal values for count, motility and morphology, and how to read your sperm report.",
+  "image": "https://www.dhruvahospitals.com/images/dr-mounika-reddy-holding-baby.jpg",
+  "imageAlt": "Fertility specialist Dr. S Mounika Reddy holding a smiling baby",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "How is semen analysis done? Preparation, the test and your report"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/iui-treatment",
+  "kind": "blog",
+  "h1": "IUI treatment: who it suits, the procedure and what to expect",
+  "title": "IUI Treatment: Procedure and Who It Suits",
+  "description": "What IUI (intrauterine insemination) is, which couples it may help, the tests needed first, how ovulation is timed, what happens on the day, and the risks.",
+  "image": "https://www.dhruvahospitals.com/images/dr-mounika-reddy-holding-baby.jpg",
+  "imageAlt": "Fertility specialist Dr. S Mounika Reddy holding a smiling baby",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "IUI treatment: who it suits, the procedure and what to expect"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/ivf-vs-icsi",
+  "kind": "blog",
+  "h1": "IVF or ICSI: what is the difference and which one do you need?",
+  "title": "IVF vs ICSI: What Is the Difference?",
+  "description": "How IVF and ICSI differ, when ICSI is recommended for male infertility, when standard IVF is enough, surgical sperm retrieval, and what it means for cost.",
+  "image": "https://www.dhruvahospitals.com/images/dr-mounika-reddy-holding-baby.jpg",
+  "imageAlt": "Fertility specialist Dr. S Mounika Reddy holding a smiling baby",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "IVF or ICSI: what is the difference and which one do you need?"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/choosing-ivf-centre-andhra-pradesh",
+  "kind": "blog",
+  "h1": "Choosing an IVF or fertility centre in Andhra Pradesh: questions to ask",
+  "title": "Choosing an IVF Centre in Andhra Pradesh",
+  "description": "How to choose an IVF centre in Andhra Pradesh and Kadapa: ART Act registration, the specialist and embryologist, the lab, honest success information and costs.",
+  "image": "https://www.dhruvahospitals.com/images/dr-mounika-reddy-holding-baby.jpg",
+  "imageAlt": "Fertility specialist Dr. S Mounika Reddy holding a smiling baby",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Choosing an IVF or fertility centre in Andhra Pradesh: questions to ask"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/male-infertility-causes-tests",
+  "kind": "blog",
+  "h1": "Male infertility: causes, tests and treatment",
+  "title": "Male Infertility: Causes, Tests, Treatment",
+  "description": "Sperm problems are found in around half of couples who struggle to conceive. The common causes, tests starting with semen analysis, and treatment options.",
+  "image": "https://www.dhruvahospitals.com/images/dr-mounika-reddy-holding-baby.jpg",
+  "imageAlt": "Fertility specialist Dr. S Mounika Reddy holding a smiling baby",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Male infertility: causes, tests and treatment"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/diabetes-sugar-test-normal-levels",
+  "kind": "blog",
+  "h1": "Sugar test results: normal, prediabetes and diabetes levels explained",
+  "title": "Normal Sugar Levels and Diabetes Ranges",
+  "description": "Normal, prediabetes and diabetes ranges for fasting sugar, HbA1c, the 2-hour glucose test and random sugar, how to prepare, and what to do next.",
+  "image": "https://www.dhruvahospitals.com/images/doctor-explaining-x-ray.jpg",
+  "imageAlt": "Doctor explaining an X-ray to a patient",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Sugar test results: normal, prediabetes and diabetes levels explained"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/dengue-fever-warning-signs",
+  "kind": "blog",
+  "h1": "Dengue fever: symptoms, warning signs and when to go to hospital",
+  "title": "Dengue Fever: Warning Signs and Care",
+  "description": "Dengue symptoms, the warning signs of severe dengue that often appear as the fever falls, safe home care, which painkillers to avoid, and prevention.",
+  "image": "https://www.dhruvahospitals.com/images/doctor-explaining-x-ray.jpg",
+  "imageAlt": "Doctor explaining an X-ray to a patient",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Dengue fever: symptoms, warning signs and when to go to hospital"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/general-physician-kadapa-when-to-see",
+  "kind": "blog",
+  "h1": "When to see a general physician, and when to go to emergency",
+  "title": "General Physician in Kadapa: When to Visit",
+  "description": "What a general physician treats, from fevers to diabetes and BP, when to get a health check-up, and emergency signs such as chest pain and stroke.",
+  "image": "https://www.dhruvahospitals.com/images/doctor-explaining-x-ray.jpg",
+  "imageAlt": "Doctor explaining an X-ray to a patient",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "When to see a general physician, and when to go to emergency"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/blood-tests-preparation-health-check",
+  "kind": "blog",
+  "h1": "Blood tests: common tests, fasting rules and how to prepare",
+  "title": "Blood Tests: Fasting and How to Prepare",
+  "description": "What common blood tests check (CBC, sugar, HbA1c, lipids, kidney, liver, thyroid), which need fasting, how to prepare, and our diagnostic lab in Kadapa.",
+  "image": "https://www.dhruvahospitals.com/images/doctor-explaining-x-ray.jpg",
+  "imageAlt": "Doctor explaining an X-ray to a patient",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Blood tests: common tests, fasting rules and how to prepare"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/gallstones-laparoscopic-surgery",
+  "kind": "blog",
+  "h1": "Gallbladder stones: symptoms, tests and laparoscopic surgery",
+  "title": "Gallbladder Stones: Symptoms and Surgery",
+  "description": "Gallstone pain (biliary colic), warning signs such as fever and yellow eyes, when surgery is needed, and what laparoscopic gallbladder removal involves.",
+  "image": "https://www.dhruvahospitals.com/images/doctor-explaining-x-ray.jpg",
+  "imageAlt": "Doctor explaining an X-ray to a patient",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Gallbladder stones: symptoms, tests and laparoscopic surgery"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/knee-pain-arthritis",
+  "kind": "blog",
+  "h1": "Knee pain and arthritis: causes, home care and treatment",
+  "title": "Knee Pain and Arthritis: Causes, Treatment",
+  "description": "Common causes of knee pain, from sprains to osteoarthritis, home care, exercise and weight loss, urgent warning signs, and orthopaedic care in Kadapa.",
+  "image": "https://www.dhruvahospitals.com/images/doctor-explaining-x-ray.jpg",
+  "imageAlt": "Doctor explaining an X-ray to a patient",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Knee pain and arthritis: causes, home care and treatment"
+  ]
+ },
+ {
+  "url": "https://www.dhruvahospitals.com/blog/cataract-diabetic-eye-check",
+  "kind": "blog",
+  "h1": "Cataract, glaucoma and diabetic eye checks: when to see an eye doctor",
+  "title": "Cataract and Diabetic Eye Check-ups",
+  "description": "Symptoms of cataract, why glaucoma and diabetic eye disease often have no early symptoms, how often to get your eyes checked, and eye emergencies.",
+  "image": "https://www.dhruvahospitals.com/images/doctor-explaining-x-ray.jpg",
+  "imageAlt": "Doctor explaining an X-ray to a patient",
+  "section": "Health Blog",
+  "crumbs": [
+   "Home",
+   "Health Blog",
+   "Cataract, glaucoma and diabetic eye checks: when to see an eye doctor"
+  ]
+ }
+]

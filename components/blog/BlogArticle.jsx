@@ -58,6 +58,7 @@ export default function BlogArticle({ post, category, related, service, doctor }
       description={post.description}
       image={category.image}
       imageAlt={category.imageAlt}
+      article={{ publishedTime: post.publishedOn, modifiedTime: post.updatedOn }}
       jsonLd={[
         blogPostingSchema({ post, path, image: category.image, doctor }),
         breadcrumbSchema([
