@@ -117,6 +117,8 @@ const nextConfig = {
       { source: '/images/dept-womens-care.jpg', destination: '/images/pregnant-woman-resting.jpg', permanent: true },
       { source: '/images/hospital-exterior.jpg', destination: '/images/dhruva-hospitals-kadapa-building.jpg', permanent: true },
       { source: '/images/operation-theatre.jpg', destination: '/images/modular-operation-theatre.jpg', permanent: true },
+      { source: '/images/hero-poster.jpg', destination: '/images/dhruva-hospitals-kadapa-signboard.jpg', permanent: true },
+      { source: '/images/hero-poster-mobile.jpg', destination: '/images/dhruva-hospitals-kadapa-signboard-mobile.jpg', permanent: true },
       { source: '/images/service-diagnostics.jpg', destination: '/images/doctor-explaining-x-ray.jpg', permanent: true },
       { source: '/images/service-gynaecology.jpg', destination: '/images/gynaecologist-consultation-desk.jpg', permanent: true },
       { source: '/images/service-maternity.jpg', destination: '/images/pregnancy-consultation.jpg', permanent: true },

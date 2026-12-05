@@ -47,7 +47,7 @@ All photos live in `public/images/`. To update one, replace the file and keep th
 
 ### Hero video
 
-The home page hero plays `public/videos/hero-*.mp4` (1920×1080 for desktop, a 720×1280 portrait crop for phones), each in AV1 with an H.264 fallback, with matching poster frames in `public/images/hero-poster*.jpg`. The 4K original lives in `media-source/` (git-ignored). To replace the video, re-encode it into the same four files and two posters, for example:
+The home page hero plays `public/videos/hero-*.mp4` (1920×1080 for desktop, a 720×1280 portrait crop for phones), each in AV1 with an H.264 fallback, with matching poster frames in `public/images/dhruva-hospitals-kadapa-signboard*.jpg`. The 4K original lives in `media-source/` (git-ignored). To replace the video, re-encode it into the same four files and two posters, for example:
 
 ```bash
 ffmpeg -i source.mov -an -vf "scale=1920:1080" -c:v libsvtav1 -preset 6 -crf 34 -g 60 -movflags +faststart public/videos/hero-desktop-av1.mp4

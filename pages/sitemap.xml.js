@@ -23,7 +23,11 @@ const staticPaths = [
 
 // Photos listed for Google Images on the pages that show them.
 const pageImages = {
-  '/': ['/images/dhruva-hospitals-kadapa-team.jpg', '/images/dhruva-hospitals-kadapa-building.jpg'],
+  '/': [
+    '/images/dhruva-hospitals-kadapa-signboard.jpg',
+    '/images/dhruva-hospitals-kadapa-team.jpg',
+    '/images/dhruva-hospitals-kadapa-building.jpg',
+  ],
   '/about': ['/images/dhruva-hospitals-kadapa-team.jpg', '/images/dr-mounika-reddy-and-dr-sudarshan-reddy.jpg'],
   '/facilities': gallery.map((photo) => photo.src),
 };

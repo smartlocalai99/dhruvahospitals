@@ -30,16 +30,17 @@ const SOURCES = {
 };
 
 // The poster is the first frame of the video, so the switch to playback is seamless.
-const posterProps = { alt: '', sizes: '100vw', quality: 70 };
+const posterAlt = 'Dhruva Hospitals building and signboard in Kadapa';
+const posterProps = { alt: posterAlt, sizes: '100vw', quality: 70 };
 const { props: { srcSet: mobilePoster } } = getImageProps({
   ...posterProps,
-  src: '/images/hero-poster-mobile.jpg',
+  src: '/images/dhruva-hospitals-kadapa-signboard-mobile.jpg',
   width: 720,
   height: 1280,
 });
 const { props: { srcSet: desktopPoster, ...poster } } = getImageProps({
   ...posterProps,
-  src: '/images/hero-poster.jpg',
+  src: '/images/dhruva-hospitals-kadapa-signboard.jpg',
   width: 1920,
   height: 1080,
 });
@@ -220,7 +221,7 @@ export default function HeroVideo() {
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           {...poster}
-          alt=""
+          alt={posterAlt}
           loading="eager"
           fetchpriority="high"
           className="absolute inset-0 h-full w-full object-cover"
