@@ -4,6 +4,7 @@ import {
   FaInstagram,
   FaFacebookF,
   FaYoutube,
+  FaPinterestP,
   FaWhatsapp,
 } from 'react-icons/fa';
 import { site, callNumbers, whatsappLink } from '@/lib/site';
@@ -37,11 +38,16 @@ const socialLinks = [
     icon: FaYoutube,
   },
   {
+    href: site.socials.pinterest,
+    label: 'Pinterest',
+    icon: FaPinterestP,
+  },
+  {
     href: whatsappLink(),
     label: 'WhatsApp',
     icon: FaWhatsapp,
   },
-];
+].filter((link) => link.href);
 
 export default function Footer() {
   return (
