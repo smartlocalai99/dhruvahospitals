@@ -6,14 +6,14 @@ Use the same name, address and phone everywhere, copied exactly from below.
 
 ```
 Dhruva Hospitals
-1/705-1, Pylon Circle, Beside Raithu Bazar, Dwaraka Nagar, Yerramukkapalli, Kadapa, Andhra Pradesh 516001
+1/705-1, beside Raithu Bazar, Dwaraka Nagar, Sandhya Circle, Kadapa, Andhra Pradesh 516001
 Phone: 099599 59694 · 24/7 Emergency: 90368 52311
 https://www.dhruvahospitals.com
 ```
 
 **Short description** (for directories; about 600 characters):
 
-> Dhruva Hospitals is a mother and child hospital at Pylon Circle, Kadapa. We offer pregnancy care and normal and caesarean delivery, a Level III NICU for newborns, children's care, gynaecology and laparoscopic surgery, and fertility treatment including IUI and IVF, along with general medicine, general surgery, eye care and orthopaedics. Founded by Dr. Sudarshan Reddy K (Paediatrician & Neonatologist) and Dr. S Mounika Reddy (Gynaecologist & IVF Specialist). Open 24/7 for emergencies: 90368 52311.
+> Dhruva Hospitals is a mother and child hospital at Sandhya Circle, Kadapa. We offer pregnancy care and normal and caesarean delivery, a Level III NICU for newborns, children's care, gynaecology and laparoscopic surgery, and fertility treatment including IUI and IVF, along with general medicine, general surgery, eye care and orthopaedics. Founded by Dr. Sudarshan Reddy K (Paediatrician & Neonatologist) and Dr. S Mounika Reddy (Gynaecologist & IVF Specialist). Open 24/7 for emergencies: 90368 52311.
 
 ## Which photos to use
 
@@ -58,8 +58,8 @@ The pins are 1000×1500 images already online at `https://www.dhruvahospitals.co
 2. **Claim the website:** Settings, then Claimed accounts, then Website, then dhruvahospitals.com. Choose "Add HTML tag" and send me the code. I'll add it to the site. Claiming puts your name and logo on every pin that links to the site.
 3. **Bulk upload:** Create Pin, then Create in bulk, then upload `docs/pinterest-pins.csv`.
    - The boards are created automatically: Pregnancy & Delivery Tips, Newborn Baby Care, Child Health Tips for Parents, Women's Health Periods & PCOD, Fertility & IVF Guide, General Health Tips, Our Services, and Inside Dhruva Hospitals.
-   - The pins are scheduled 3 a day from 6 to 29 December 2026, at 10:00, 14:00 and 18:00. Posting gradually looks natural to Pinterest; 71 at once can be flagged as spam.
-   - If you upload after 6 December, the past dates fail. Ask me to regenerate the file with new dates.
+   - The pins are scheduled 3 a day from 12 December 2026 to 4 January 2027, at 10:00, 14:00 and 18:00. Posting gradually looks natural to Pinterest; 71 at once can be flagged as spam.
+   - If you upload after 12 December, the past dates fail. Ask me to regenerate the file with new dates.
 4. Blog posts now carry article tags, so Pinterest shows the title and description under each pin ("Rich Pins").
 
 Pinterest links don't pass Google ranking directly, but pins appear in Google Images and send visitors to the articles.

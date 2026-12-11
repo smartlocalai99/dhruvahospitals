@@ -5,7 +5,7 @@ import puppeteer from 'puppeteer-core';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 
 const SITE = process.cwd(); // run from the repo root
-const START = process.env.PIN_START || '2026-12-06'; // first publish day
+const START = process.env.PIN_START || '2026-12-12'; // first publish day
 const TMP = `${(await import('node:os')).tmpdir()}/dhruva-pin.html`;
 const OUT = `${SITE}/public/images/pins`;
 const B = 'https://www.dhruvahospitals.com';
@@ -35,8 +35,8 @@ const pins = pages.map((p) => {
 
 // Real photos of the hospital, linking to the page that shows them.
 const real = [
-  ['dhruva-hospitals-kadapa-signboard-mobile.jpg', 'Dhruva Hospitals, Kadapa', 'Mother, child & IVF hospital at Pylon Circle', 'Dhruva Hospitals Kadapa: 24/7 Mother, Child & IVF Hospital', '/'],
-  ['dhruva-hospitals-kadapa-building.jpg', 'Find us', 'Dhruva Hospitals, beside Raithu Bazar, Pylon Circle, Kadapa', 'How to Reach Dhruva Hospitals, Pylon Circle, Kadapa', '/contact'],
+  ['dhruva-hospitals-kadapa-signboard-mobile.jpg', 'Dhruva Hospitals, Kadapa', 'Mother, child & IVF hospital at Sandhya Circle', 'Dhruva Hospitals Kadapa: 24/7 Mother, Child & IVF Hospital', '/'],
+  ['dhruva-hospitals-kadapa-building.jpg', 'Find us', 'Dhruva Hospitals, beside Raithu Bazar, Sandhya Circle, Kadapa', 'How to Reach Dhruva Hospitals, Sandhya Circle, Kadapa', '/contact'],
   ['dhruva-hospitals-kadapa-team.jpg', 'Our team', 'Meet the doctors and staff of Dhruva Hospitals, Kadapa', 'Meet the Team at Dhruva Hospitals, Kadapa', '/about'],
   ['gallery/dhruva-hospitals-reception.jpg', 'Our hospital', 'Reception at Dhruva Hospitals, Kadapa', 'Reception and Facilities at Dhruva Hospitals, Kadapa', '/facilities'],
   ['gallery/dhruva-hospitals-entrance.jpg', 'Our hospital', 'Entrance and signboard of Dhruva Hospitals, Kadapa', 'Dhruva Hospitals Kadapa: Entrance and Directions', '/contact'],
@@ -48,7 +48,7 @@ const real = [
 ].map(([photo, label, heading, title, path]) => ({
   name: `hospital-${photo.split('/').pop().replace('.jpg', '')}`, photo: `/images/${photo}`, label, board: INSIDE_BOARD,
   heading, title, link: B + path,
-  description: `${heading}. Pregnancy and delivery, Level III NICU, children’s care, gynaecology and IVF at Dhruva Hospitals, Pylon Circle, Kadapa.`,
+  description: `${heading}. Pregnancy and delivery, Level III NICU, children’s care, gynaecology and IVF at Dhruva Hospitals, Sandhya Circle, Kadapa.`,
 }));
 
 const all = [...pins, ...real];
@@ -66,7 +66,7 @@ h1{font-size:${p.heading.length > 70 ? 54 : p.heading.length > 45 ? 62 : 70}px;l
 .ft img{height:84px}.ft div{text-align:right;color:#0A2650;font-size:26px;line-height:1.35;font-weight:600}.ft b{color:#C82F2F;font-weight:800}
 </style></head><body><div class="ph"><span class="chip">${esc(p.label)}</span></div>
 <div class="pn"><h1>${esc(p.heading)}</h1><div class="more">Read more at dhruvahospitals.com →</div></div>
-<div class="ft"><img src="file://${SITE}/public/images/logo.png"><div>Pylon Circle, Kadapa<br><b>24/7 Emergency 90368 52311</b></div></div></body></html>`;
+<div class="ft"><img src="file://${SITE}/public/images/logo.png"><div>Sandhya Circle, Kadapa<br><b>24/7 Emergency 90368 52311</b></div></div></body></html>`;
 
 const browser = await puppeteer.launch({ executablePath: process.env.CHROME_PATH || '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: 'new', args: ['--allow-file-access-from-files'] });
 const page = await browser.newPage();
@@ -90,7 +90,7 @@ const order = [...real.slice(0, 3), ...pins.filter((p) => p.board === SERVICES_B
 const start = new Date(`${START}T10:00:00Z`); // written as IST wall-clock times
 order.forEach((p, i) => {
   const d = new Date(start.getTime() + Math.floor(i / 3) * 86400000 + (i % 3) * 4 * 3600000);
-  const where = p.description.includes('Pylon Circle, Kadapa') ? '' : ' Dhruva Hospitals, Pylon Circle, Kadapa.';
+  const where = p.description.includes('Sandhya Circle, Kadapa') ? '' : ' Dhruva Hospitals, Sandhya Circle, Kadapa.';
   const desc = `${p.description}${where} 24/7 emergency: 90368 52311.`.slice(0, 500);
   rows.push([p.title.slice(0, 100), `${B}/images/pins/${p.name}.jpg`, p.board, '', desc, p.link, d.toISOString().slice(0, 19), '']);
 });
