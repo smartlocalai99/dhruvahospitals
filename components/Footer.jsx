@@ -82,9 +82,9 @@ export default function Footer() {
 
         {/* Contact */}
         <div>
-          <h2 className="text-sm font-semibold tracking-wide">
+          <p className="text-sm font-semibold tracking-wide">
             Contact
-          </h2>
+          </p>
 
           <ul className="mt-5 space-y-3 text-sm text-navy-100">
             {callNumbers.map((number) => (
@@ -118,9 +118,9 @@ export default function Footer() {
 
         {/* Social Media */}
         <div>
-          <h2 className="text-sm font-semibold tracking-wide">
+          <p className="text-sm font-semibold tracking-wide">
             Social Media
-          </h2>
+          </p>
 
           <div className="mt-5 flex items-center gap-4">
             {socialLinks.map((link) => {
@@ -142,9 +142,9 @@ export default function Footer() {
             })}
           </div>
 
-          <h2 className="mt-8 text-sm font-semibold tracking-wide">
+          <p className="mt-8 text-sm font-semibold tracking-wide">
             Timings
-          </h2>
+          </p>
 
           <ul className="mt-5 space-y-3 text-sm text-navy-100">
             <li>OPD: {site.hours.opd}</li>
@@ -154,9 +154,9 @@ export default function Footer() {
 
         {/* Pages */}
         <div>
-          <h2 className="text-sm font-semibold tracking-wide">
+          <p className="text-sm font-semibold tracking-wide">
             Pages
-          </h2>
+          </p>
 
           <ul className="mt-5 space-y-3 text-sm text-navy-100">
             {pageLinks.map((link) => (

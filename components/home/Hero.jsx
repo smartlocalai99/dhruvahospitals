@@ -4,12 +4,13 @@ import CoverImage from '../CoverImage';
 import CountUp from '../CountUp';
 import BookCallButton from '../BookCallButton';
 import { StarIcon, GoogleGIcon } from '../Icons';
+import { specialistCount } from '@/lib/data';
 
 const avatars = ['/images/avatar-1.jpg', '/images/avatar-2.jpg', '/images/avatar-3.jpg'];
 
 const trustPoints = [
-  { value: '5,000+', label: 'Patients served' },
-  { value: '15+', label: 'Expert specialists' },
+  { value: String(specialistCount), label: 'Specialist doctors' },
+  { value: 'Level III', label: 'NICU for newborns' },
   { value: '24/7', label: 'Emergency care' },
 ];
 

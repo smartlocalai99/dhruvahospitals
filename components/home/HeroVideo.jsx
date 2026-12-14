@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import BookCallButton from '../BookCallButton';
 import { PauseIcon, PhoneIcon, PlayIcon } from '../Icons';
-import { doctors } from '@/lib/data';
+import { doctors, specialistCount } from '@/lib/data';
 import { site } from '@/lib/site';
 
 // Phones in portrait get a 720×1280 crop; everything else gets 1920×1080.
@@ -273,7 +273,7 @@ export default function HeroVideo() {
               ))}
             </span>
             <span className="min-w-0">
-              <span className="block text-sm font-semibold">15+ specialists</span>
+              <span className="block text-sm font-semibold">{specialistCount} specialists</span>
               <span className="block text-xs text-white/80 sm:text-sm">Meet our doctors</span>
             </span>
           </Link>

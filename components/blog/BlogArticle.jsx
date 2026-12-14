@@ -114,6 +114,18 @@ export default function BlogArticle({ post, category, related, service, doctor }
               </dl>
             </div>
 
+            {reviewed && post.doctorNote && (
+              <figure className="mt-10 border-l-4 border-navy-700 pl-5">
+                <blockquote className="text-base leading-relaxed text-neutral-800 sm:text-lg">{post.doctorNote}</blockquote>
+                <figcaption className="mt-3 text-sm text-neutral-600">
+                  <Link href={`/doctors/${doctor.slug}`} className="font-semibold text-navy-700 hover:underline">
+                    {doctor.name}
+                  </Link>
+                  , {doctor.title}
+                </figcaption>
+              </figure>
+            )}
+
             <figure className="mt-10">
               <CoverImage
                 src={category.image}
