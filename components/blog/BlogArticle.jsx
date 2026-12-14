@@ -9,6 +9,58 @@ import { formatDate } from '@/lib/guide-languages';
 import { site, whatsappLink } from '@/lib/site';
 import { blogPostingSchema, breadcrumbSchema } from '@/lib/schema';
 
+// Interface text for the English (/blog) and Telugu (/te/blog) articles.
+const blogUi = {
+  en: {
+    basePath: '/blog',
+    hrefLang: 'en-IN',
+    ogLocale: 'en_IN',
+    blogName: 'Health Blog',
+    allArticles: 'All health articles',
+    shortAnswer: 'Short answer',
+    published: 'Published',
+    updated: 'Last updated',
+    publishedBy: 'Published by',
+    publisher: 'Dhruva Hospitals, Kadapa',
+    reviewer: 'Clinical reviewer',
+    questions: 'Common questions',
+    readNext: 'Read next',
+    sources: 'Sources',
+    disclaimer: 'This article is general information, not a diagnosis or treatment plan. In an emergency, call',
+    talkTitle: 'Talk to our doctors',
+    talkText: (opd) => `Book a consultation by phone or WhatsApp. OPD hours are ${opd}.`,
+    book: 'Book an appointment',
+    emergency: '24/7 Emergency',
+    atDhruva: 'At Dhruva Hospitals',
+    more: (label) => `More on ${label.toLowerCase()}`,
+    switchLabel: 'తెలుగులో చదవండి',
+  },
+  te: {
+    basePath: '/te/blog',
+    hrefLang: 'te-IN',
+    ogLocale: 'te_IN',
+    blogName: 'ఆరోగ్య వ్యాసాలు',
+    allArticles: 'అన్ని ఆరోగ్య వ్యాసాలు',
+    shortAnswer: 'క్లుప్తంగా',
+    published: 'ప్రచురణ తేదీ',
+    updated: 'చివరిగా నవీకరించింది',
+    publishedBy: 'ప్రచురణ',
+    publisher: 'ధ్రువ హాస్పిటల్స్, కడప',
+    reviewer: 'వైద్య సమీక్ష',
+    questions: 'తరచుగా అడిగే ప్రశ్నలు',
+    readNext: 'ఇవి కూడా చదవండి',
+    sources: 'వనరులు (ఇంగ్లీష్)',
+    disclaimer: 'ఈ వ్యాసం సాధారణ సమాచారం కోసం మాత్రమే; ఇది వ్యాధి నిర్ధారణ లేదా చికిత్స ప్రణాళిక కాదు. అత్యవసర పరిస్థితిలో కాల్ చేయండి:',
+    talkTitle: 'మా డాక్టర్లతో మాట్లాడండి',
+    talkText: (opd) => `ఫోన్ లేదా WhatsApp ద్వారా కన్సల్టేషన్ బుక్ చేయండి. OPD సమయం ${opd}.`,
+    book: 'అపాయింట్‌మెంట్ బుక్ చేయండి',
+    emergency: '24/7 అత్యవసరం',
+    atDhruva: 'ధ్రువ హాస్పిటల్స్‌లో',
+    more: () => 'మరిన్ని తెలుగు వ్యాసాలు',
+    switchLabel: 'Read in English',
+  },
+};
+
 function Table({ columns, rows }) {
   return (
     <div className="mt-5 overflow-x-auto rounded-2xl border border-neutral-200">
@@ -46,10 +98,14 @@ function Table({ columns, rows }) {
 
 // One health-blog article. `post` comes from lib/blog; `category` is its category; `related` lists other
 // articles ({ slug, title }); `service` ({ slug, title }) and `doctor` ({ slug, name, title }) link to the
-// matching service page and doctor profile.
-export default function BlogArticle({ post, category, related, service, doctor }) {
-  const path = `/blog/${post.slug}`;
+// matching service page and doctor profile. `lang` is 'en' or 'te'; `teluguAvailable` marks an English article
+// that also has a Telugu version (lib/blog-te.js), so the two link to each other.
+export default function BlogArticle({ post, category, related, service, doctor, lang = 'en', teluguAvailable = false }) {
+  const ui = blogUi[lang];
+  const path = `${ui.basePath}/${post.slug}`;
   const reviewed = Boolean(post.reviewedOn && doctor);
+  const bilingual = lang === 'te' || teluguAvailable;
+  const otherLangPath = lang === 'te' ? `/blog/${post.slug}` : `/te/blog/${post.slug}`;
 
   return (
     <Layout
@@ -59,55 +115,73 @@ export default function BlogArticle({ post, category, related, service, doctor }
       image={category.image}
       imageAlt={category.imageAlt}
       article={{ publishedTime: post.publishedOn, modifiedTime: post.updatedOn }}
+      ogLocale={ui.ogLocale}
+      alternates={
+        bilingual
+          ? [
+              { hrefLang: blogUi.en.hrefLang, path: `/blog/${post.slug}` },
+              { hrefLang: blogUi.te.hrefLang, path: `/te/blog/${post.slug}` },
+            ]
+          : []
+      }
       jsonLd={[
-        blogPostingSchema({ post, path, image: category.image, doctor }),
+        blogPostingSchema({ post, path, image: category.image, doctor, inLanguage: ui.hrefLang }),
         breadcrumbSchema([
           { name: 'Home', path: '/' },
-          { name: 'Health Blog', path: '/blog' },
+          { name: ui.blogName, path: ui.basePath },
           { name: post.title, path },
         ]),
       ]}
     >
+      <div lang={lang} className={lang === 'te' ? 'telugu-page' : undefined}>
       <PageHeader eyebrow={category.label} title={post.title} />
 
       <section className="container-page py-16 sm:py-20">
-        <Link href="/blog" className="text-link">
-          <ArrowLeftIcon className="h-4 w-4" aria-hidden="true" />
-          All health articles
-        </Link>
+        <div className="flex flex-wrap items-center justify-between gap-4">
+          <Link href={ui.basePath} className="text-link">
+            <ArrowLeftIcon className="h-4 w-4" aria-hidden="true" />
+            {ui.allArticles}
+          </Link>
+          {bilingual && (
+            <Link href={otherLangPath} hrefLang={lang === 'te' ? 'en-IN' : 'te-IN'} className="text-link">
+              {ui.switchLabel}
+              <ArrowRightIcon className="h-4 w-4" aria-hidden="true" />
+            </Link>
+          )}
+        </div>
 
         <div className="mt-8 grid gap-12 lg:grid-cols-[1fr_340px] lg:gap-14">
           <article className="min-w-0 max-w-3xl">
             <div className="info-card sm:p-8">
-              <h2 className="text-sm font-semibold text-navy-700">Short answer</h2>
+              <h2 className="text-sm font-semibold text-navy-700">{ui.shortAnswer}</h2>
               <p className="mt-3 text-base leading-relaxed text-neutral-900 sm:text-lg">{post.answer}</p>
               <dl className="mt-6 flex flex-wrap gap-x-10 gap-y-3 border-t border-navy-100 pt-5 text-sm">
                 <div>
-                  <dt className="text-neutral-600">Published</dt>
+                  <dt className="text-neutral-600">{ui.published}</dt>
                   <dd className="mt-0.5 font-semibold text-neutral-950">
-                    <time dateTime={post.publishedOn}>{formatDate(post.publishedOn)}</time>
+                    <time dateTime={post.publishedOn}>{formatDate(post.publishedOn, lang)}</time>
                   </dd>
                 </div>
                 {post.updatedOn !== post.publishedOn && (
                   <div>
-                    <dt className="text-neutral-600">Last updated</dt>
+                    <dt className="text-neutral-600">{ui.updated}</dt>
                     <dd className="mt-0.5 font-semibold text-neutral-950">
-                      <time dateTime={post.updatedOn}>{formatDate(post.updatedOn)}</time>
+                      <time dateTime={post.updatedOn}>{formatDate(post.updatedOn, lang)}</time>
                     </dd>
                   </div>
                 )}
                 <div>
-                  <dt className="text-neutral-600">Published by</dt>
-                  <dd className="mt-0.5 font-semibold text-neutral-950">Dhruva Hospitals, Kadapa</dd>
+                  <dt className="text-neutral-600">{ui.publishedBy}</dt>
+                  <dd className="mt-0.5 font-semibold text-neutral-950">{ui.publisher}</dd>
                 </div>
                 {reviewed && (
                   <div>
-                    <dt className="text-neutral-600">Clinical reviewer</dt>
+                    <dt className="text-neutral-600">{ui.reviewer}</dt>
                     <dd className="mt-0.5 font-semibold text-neutral-950">
                       <Link href={`/doctors/${doctor.slug}`} className="text-navy-700 hover:underline">
                         {doctor.name}
                       </Link>
-                      , <time dateTime={post.reviewedOn}>{formatDate(post.reviewedOn)}</time>
+                      , <time dateTime={post.reviewedOn}>{formatDate(post.reviewedOn, lang)}</time>
                     </dd>
                   </div>
                 )}
@@ -175,7 +249,7 @@ export default function BlogArticle({ post, category, related, service, doctor }
 
             {post.faqs.length > 0 && (
               <div className="mt-14">
-                <h2 className="text-2xl font-bold tracking-tight text-neutral-950 sm:text-3xl">Common questions</h2>
+                <h2 className="text-2xl font-bold tracking-tight text-neutral-950 sm:text-3xl">{ui.questions}</h2>
                 <div className="mt-6 border-t border-neutral-200">
                   {post.faqs.map((faq) => (
                     <div key={faq.question} className="border-b border-neutral-200 py-5">
@@ -189,7 +263,7 @@ export default function BlogArticle({ post, category, related, service, doctor }
 
             {post.links.length > 0 && (
               <div className="mt-14">
-                <h2 className="text-base font-semibold text-neutral-950">Read next</h2>
+                <h2 className="text-base font-semibold text-neutral-950">{ui.readNext}</h2>
                 <ul className="mt-4 flex flex-col gap-3">
                   {post.links.map((link) => (
                     <li key={link.href}>
@@ -205,7 +279,7 @@ export default function BlogArticle({ post, category, related, service, doctor }
 
             {post.sources.length > 0 && (
               <div className="mt-14">
-                <h2 className="text-base font-semibold text-neutral-950">Sources</h2>
+                <h2 className="text-base font-semibold text-neutral-950">{ui.sources}</h2>
                 <ul className="mt-3 space-y-2 text-sm">
                   {post.sources.map((source) => (
                     <li key={source.url}>
@@ -224,7 +298,7 @@ export default function BlogArticle({ post, category, related, service, doctor }
             )}
 
             <p className="mt-12 text-sm text-neutral-500">
-              This article is general information, not a diagnosis or treatment plan. In an emergency, call{' '}
+              {ui.disclaimer}{' '}
               <a href={site.phones.emergency.href} className="font-semibold text-brandred-600 hover:underline">
                 {site.phones.emergency.display}
               </a>
@@ -234,11 +308,9 @@ export default function BlogArticle({ post, category, related, service, doctor }
 
           <aside className="space-y-6 lg:sticky lg:top-28 lg:self-start">
             <div className="rounded-3xl bg-navy-700 p-7 text-white">
-              <h2 className="text-xl font-semibold">Talk to our doctors</h2>
-              <p className="mt-2 text-sm leading-relaxed text-navy-100">
-                Book a consultation by phone or WhatsApp. OPD hours are {site.hours.opd}.
-              </p>
-              <BookCallButton className="btn-light mt-6 w-full" />
+              <h2 className="text-xl font-semibold">{ui.talkTitle}</h2>
+              <p className="mt-2 text-sm leading-relaxed text-navy-100">{ui.talkText(site.hours.opd)}</p>
+              <BookCallButton label={ui.book} className="btn-light mt-6 w-full" />
               <a
                 href={whatsappLink()}
                 target="_blank"
@@ -249,7 +321,7 @@ export default function BlogArticle({ post, category, related, service, doctor }
                 WhatsApp
               </a>
               <div className="mt-6 border-t border-white/15 pt-5 text-sm text-navy-100">
-                <p>24/7 Emergency</p>
+                <p>{ui.emergency}</p>
                 <a href={site.phones.emergency.href} className="mt-1 block text-lg font-semibold text-white hover:underline">
                   {site.phones.emergency.display}
                 </a>
@@ -258,11 +330,11 @@ export default function BlogArticle({ post, category, related, service, doctor }
 
             {(service || doctor) && (
               <div className="rounded-3xl border border-navy-200 p-7">
-                <h2 className="text-lg font-semibold text-neutral-950">At Dhruva Hospitals</h2>
+                <h2 className="text-lg font-semibold text-neutral-950">{ui.atDhruva}</h2>
                 <ul className="mt-4 space-y-3 text-sm">
                   {service && (
                     <li>
-                      <Link href={`/services/${service.slug}`} className="text-link">
+                      <Link href={service.path || `/services/${service.slug}`} className="text-link">
                         {service.title}
                         <ArrowRightIcon className="h-4 w-4" aria-hidden="true" />
                       </Link>
@@ -282,12 +354,12 @@ export default function BlogArticle({ post, category, related, service, doctor }
 
             {related.length > 0 && (
               <div className="rounded-3xl border border-navy-200 p-7">
-                <h2 className="text-lg font-semibold text-neutral-950">More on {category.label.toLowerCase()}</h2>
+                <h2 className="text-lg font-semibold text-neutral-950">{ui.more(category.label)}</h2>
                 <ul className="mt-4 divide-y divide-neutral-100">
                   {related.map((item) => (
                     <li key={item.slug}>
                       <Link
-                        href={`/blog/${item.slug}`}
+                        href={`${ui.basePath}/${item.slug}`}
                         className="group flex items-center justify-between gap-3 py-3 text-sm font-medium text-neutral-800 transition-colors hover:text-navy-700"
                       >
                         {item.title}
@@ -304,6 +376,7 @@ export default function BlogArticle({ post, category, related, service, doctor }
           </aside>
         </div>
       </section>
+      </div>
     </Layout>
   );
 }

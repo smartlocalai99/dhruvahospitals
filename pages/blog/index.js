@@ -48,6 +48,13 @@ export default function BlogIndexPage({ sections, total }) {
           ))}
         </nav>
 
+        <p className="mt-6 text-sm">
+          <Link href="/te/blog" hrefLang="te-IN" className="text-link" lang="te">
+            తెలుగులో ఆరోగ్య వ్యాసాలు చదవండి
+            <ArrowRightIcon className="h-4 w-4" aria-hidden="true" />
+          </Link>
+        </p>
+
         {sections.map((section) => (
           <div key={section.key} id={section.key} className="mt-16 scroll-mt-28">
             <h2 className="text-2xl font-bold tracking-tight text-neutral-950 sm:text-3xl">{section.label}</h2>

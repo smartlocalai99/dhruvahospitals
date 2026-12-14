@@ -1,6 +1,7 @@
 import BlogArticle from '@/components/blog/BlogArticle';
 import { getDoctor, getService, hasProfile } from '@/lib/data';
 import { getCategory, getPost, posts } from '@/lib/blog';
+import { hasTelugu } from '@/lib/blog-te';
 
 export default function BlogPostPage(props) {
   return <BlogArticle {...props} />;
@@ -31,6 +32,7 @@ export function getStaticProps({ params }) {
       related: relatedPosts(post).map((item) => ({ slug: item.slug, title: item.title })),
       service: service ? { slug: service.slug, title: service.title } : null,
       doctor: doctor && hasProfile(doctor) ? { slug: doctor.slug, name: doctor.name, title: doctor.title } : null,
+      teluguAvailable: hasTelugu(post.slug),
     },
   };
 }

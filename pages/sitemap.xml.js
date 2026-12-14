@@ -2,7 +2,8 @@ import { doctors, gallery, getService, hasProfile, services } from '@/lib/data';
 import { guidePath } from '@/lib/guide-languages';
 import { publishedGuides } from '@/lib/guides';
 import { teServicePath, teServiceSlugs } from '@/lib/services-te';
-import { getCategory, postPath, posts } from '@/lib/blog';
+import { getCategory, getPost, postPath, posts } from '@/lib/blog';
+import { teBlogPath, teBlogSlugs } from '@/lib/blog-te';
 import { absoluteUrl } from '@/lib/site';
 
 const staticPaths = [
@@ -15,6 +16,7 @@ const staticPaths = [
   '/guides',
   '/te/guides',
   '/blog',
+  '/te/blog',
   '/about',
   '/contact',
   '/privacy',
@@ -43,6 +45,7 @@ function buildSitemap() {
       images: [doctor.image, doctor.photoAtHospital].filter(Boolean),
     })),
     ...posts.map((post) => ({ path: postPath(post.slug), lastmod: post.updatedOn, images: [getCategory(post.category).image] })),
+    ...teBlogSlugs.map((slug) => ({ path: teBlogPath(slug), lastmod: getPost(slug).updatedOn })),
     ...publishedGuides.flatMap((guide) =>
       ['en', 'te'].map((lang) => ({ path: guidePath(guide.slug, lang), lastmod: guide.updatedOn }))
     ),
