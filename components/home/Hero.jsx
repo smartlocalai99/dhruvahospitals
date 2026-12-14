@@ -65,7 +65,7 @@ export default function Hero() {
               </div>
 
               <p className="mt-0.5 text-sm text-neutral-600">
-                4.9 average rating from 100+ patients
+                4.9 on Google from 150+ reviews
               </p>
             </div>
           </div>

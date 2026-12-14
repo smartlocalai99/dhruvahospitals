@@ -1,6 +1,7 @@
 import SectionHeading from '../SectionHeading';
 import { StarIcon } from '../Icons';
 import { testimonials } from '@/lib/data';
+import { googleMapsUrl } from '@/lib/site';
 
 export default function Testimonials() {
   return (
@@ -8,8 +9,8 @@ export default function Testimonials() {
       <div className="container-page">
         <SectionHeading
           eyebrow="Patient Voices"
-          title="Trusted by Thousands of Happy Families"
-          description="What families across Rayalaseema say about their care at Dhruva Hospitals."
+          title="Rated 4.9 by Families on Google"
+          description="Real Google reviews from families we have cared for, quoted in their own words."
           eyebrowClassName="bg-white"
         />
 
@@ -37,13 +38,24 @@ export default function Testimonials() {
                 <span>
                   <span className="block text-sm font-semibold text-neutral-950">{testimonial.name}</span>
                   <span className="block text-xs text-neutral-500">
-                    {testimonial.location} · {testimonial.service}
+                    Google review · {testimonial.service}
                   </span>
                 </span>
               </figcaption>
             </figure>
           ))}
         </div>
+
+        <p className="mt-10 text-center">
+          <a
+            href={googleMapsUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-sm font-semibold text-navy-700 underline underline-offset-4 hover:text-navy-900"
+          >
+            Read all reviews on Google
+          </a>
+        </p>
       </div>
     </section>
   );
