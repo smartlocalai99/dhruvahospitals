@@ -1,7 +1,7 @@
 import BlogArticle from '@/components/blog/BlogArticle';
 import { getDoctor, getService, hasProfile } from '@/lib/data';
 import { getCategory, getPost } from '@/lib/blog';
-import { blogCategoriesTe, blogTe, teBlogSlugs } from '@/lib/blog-te';
+import { blogCategoriesTe, blogTe, teBlogDates, teBlogSlugs } from '@/lib/blog-te';
 import { servicesTe, teServicePath } from '@/lib/services-te';
 
 export default function TeluguBlogPostPage(props) {
@@ -12,7 +12,8 @@ export function getStaticPaths() {
   return { paths: teBlogSlugs.map((slug) => ({ params: { slug } })), fallback: false };
 }
 
-// The Telugu text (lib/blog-te.js) over the English article's dates, doctor, service and sources.
+// The Telugu text (lib/blog-te.js) over the English article's doctor, service and sources. The page has
+// its own dates, and its title tag comes from the Telugu title (the English fullTitle is dropped).
 // "Read next" links point to English pages, so they are left out here.
 export function getStaticProps({ params }) {
   const english = getPost(params.slug);
@@ -28,6 +29,8 @@ export function getStaticProps({ params }) {
         reviewedOn: null,
         doctorNote: null,
         ...english,
+        fullTitle: null,
+        ...teBlogDates(params.slug),
         ...te,
         links: [],
       },

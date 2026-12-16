@@ -331,7 +331,7 @@ export default function ServiceArticle({
                       </li>
                     ))}
                   </ul>
-                  <Link href="/blog" className="text-link mt-4">
+                  <Link href={lang === 'te' ? '/te/blog' : '/blog'} className="text-link mt-4">
                     {ui.allArticles}
                     <ArrowRightIcon className="h-4 w-4" aria-hidden="true" />
                   </Link>

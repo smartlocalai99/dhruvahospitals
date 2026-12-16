@@ -4,9 +4,10 @@ import PageHeader from '@/components/PageHeader';
 import CoverImage from '@/components/CoverImage';
 import DoctorCard from '@/components/DoctorCard';
 import BookCallButton from '@/components/BookCallButton';
-import { ArrowLeftIcon, CheckIcon } from '@/components/Icons';
+import { ArrowLeftIcon, ArrowRightIcon, CheckIcon } from '@/components/Icons';
 import { doctors, getDoctor, getService, hasProfile } from '@/lib/data';
 import { site } from '@/lib/site';
+import { postPath, reviewedPostsByCategory } from '@/lib/blog';
 import { guidePath } from '@/lib/guide-languages';
 import { publishedGuides } from '@/lib/guides';
 import { breadcrumbSchema, hospitalSchema, physicianSchema } from '@/lib/schema';
@@ -26,7 +27,7 @@ function CheckList({ items }) {
   );
 }
 
-export default function DoctorProfilePage({ slug, reviewedGuides }) {
+export default function DoctorProfilePage({ slug, reviewedGuides, reviewedArticles }) {
   const doctor = getDoctor(slug);
   const relatedServices = (doctor.services || []).map(getService).filter(Boolean);
   const otherDoctors = doctors.filter((item) => item.slug !== slug && hasProfile(item));
@@ -167,6 +168,38 @@ export default function DoctorProfilePage({ slug, reviewedGuides }) {
           </div>
         </div>
 
+        {reviewedArticles.length > 0 && (
+          <div className="mt-20 border-t border-neutral-100 pt-16">
+            <h2 className="text-3xl font-bold tracking-tight text-neutral-950 sm:text-4xl">Health Articles Reviewed</h2>
+            <p className="mt-3 max-w-2xl text-base leading-relaxed text-neutral-600">
+              {doctor.name} is the clinical reviewer of these articles on our health blog.
+            </p>
+            <div className="mt-10 grid items-start gap-5 md:grid-cols-2 lg:grid-cols-3">
+              {reviewedArticles.map((group) => (
+                <div key={group.key} className="rounded-3xl border border-navy-200 p-7">
+                  <h3 className="text-lg font-semibold text-neutral-950">{group.label}</h3>
+                  <ul className="mt-4 divide-y divide-neutral-100">
+                    {group.articles.map((article) => (
+                      <li key={article.href}>
+                        <Link
+                          href={article.href}
+                          className="group flex items-center justify-between gap-3 py-3 text-sm font-medium text-neutral-800 transition-colors hover:text-navy-700"
+                        >
+                          {article.title}
+                          <ArrowRightIcon
+                            className="h-4 w-4 flex-none text-navy-300 transition-transform group-hover:translate-x-0.5 group-hover:text-navy-700"
+                            aria-hidden="true"
+                          />
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
         {otherDoctors.length > 0 && (
           <div className="mt-20 border-t border-neutral-100 pt-16">
             <h2 className="text-3xl font-bold tracking-tight text-neutral-950 sm:text-4xl">Other Specialists</h2>
@@ -193,5 +226,11 @@ export function getStaticProps({ params }) {
   const reviewedGuides = publishedGuides
     .filter((guide) => guide.reviewer === params.slug && guide.reviewedOn)
     .map((guide) => ({ slug: guide.slug, title: guide.en.title }));
-  return { props: { slug: params.slug, reviewedGuides } };
+  // Blog articles this doctor has reviewed, by category. Built here so the blog isn't sent to the browser.
+  const reviewedArticles = reviewedPostsByCategory(params.slug).map((group) => ({
+    key: group.key,
+    label: group.label,
+    articles: group.posts.map((post) => ({ href: postPath(post.slug), title: post.title })),
+  }));
+  return { props: { slug: params.slug, reviewedGuides, reviewedArticles } };
 }
